@@ -1,0 +1,12 @@
+﻿namespace PracticeExercise2;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, World!");
+
+        IList<int> list = new List<int>();
+    }
+}
+
