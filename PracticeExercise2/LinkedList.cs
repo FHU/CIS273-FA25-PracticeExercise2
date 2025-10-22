@@ -39,7 +39,7 @@ public class LinkedList<T> : IList<T>
     /// <summary>
     /// Returns last element in list, null if empty.
     /// </summary>
-    public T? Last;
+    public T? Last => IsEmpty ? default: Tail.Data;
 
     // TODO
     /// <summary>
